@@ -2,5 +2,5 @@ Hallo Reto
 ***
 
 Man kann hier auch eine Wiki erstellen.
-> Test
+Wie vielseitig die Möglichkeiten sind, müsste man ausprobieren=)
 ***
